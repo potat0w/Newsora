@@ -1,12 +1,13 @@
 import '@/styles/globals.css'
+import Providers from '@/components/ThemeProvider'
 
 export default function App({ Component, pageProps }) {
   return (
-  <>
-  <title>
-    NEWS APP
-  </title>
-  <Component {...pageProps} />
-  </>
+    <Providers>
+      <title>
+        NEWS APP
+      </title>
+      <Component {...pageProps} />
+    </Providers>
   )
 }
